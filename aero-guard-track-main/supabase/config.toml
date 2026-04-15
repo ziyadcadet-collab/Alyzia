@@ -1,0 +1,4 @@
+project_id = "lnpzxjnfbltemvdeopym"
+
+[functions.analyze-incident]
+verify_jwt = false
